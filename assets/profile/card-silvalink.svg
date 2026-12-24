@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 148" width="400" height="148" role="img" aria-labelledby="t d" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', 'Fira Code', Menlo, Consolas, 'DejaVu Sans Mono', monospace">
+<title id="t">SilvaLink</title>
+<desc id="d">LoRa and BLE mesh node for emergencies. 2nd place, hardware, Makeathon 7.0. Built with ESP32, LoRa, BLE, low power.</desc>
+<style>
+.base{fill:#0b1015}.text{fill:#e6edf3}.sub{fill:#9198a1}.line{fill:#3d444d}.mauve{fill:#00FF9D}.blue{fill:#00E5FF}.green{fill:#00FF9D}.peach{fill:#FFB300}.red{fill:#FF5252}.yellow{fill:#FFC400}.teal{fill:#40C4FF}.pink{fill:#FF2ED1}.violet{fill:#B388FF}.orange{fill:#FF7043}.win{fill:#0b1015;stroke:#00FF9D;stroke-width:2}.b{font-weight:700}.ty{opacity:0}.glow{filter:url(#g)}
+.win{stroke:#FFB300}</style>
+<defs><filter id="g" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<rect x="1" y="1" width="398" height="146" rx="12" class="win"/>
+<g class="glow">
+<text x="22" y="38" font-size="18" class="peach b" xml:space="preserve">SilvaLink</text>
+</g>
+<text x="364" y="37" font-size="16" class="peach" xml:space="preserve">→</text>
+<text x="22" y="66" font-size="14" class="text" xml:space="preserve">LoRa and BLE mesh node for emergencies.</text>
+<text x="22" y="86" font-size="14" class="text" xml:space="preserve">2nd place, hardware, Makeathon 7.0.</text>
+<text x="22" y="124" font-size="12.5" class="sub" xml:space="preserve">ESP32  LoRa  BLE  low power</text>
+</svg>
