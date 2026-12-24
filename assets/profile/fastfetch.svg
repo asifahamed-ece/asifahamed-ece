@@ -1,0 +1,187 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 844 448" width="844" height="448" role="img" aria-labelledby="t d" font-family="ui-monospace, SFMono-Regular, 'JetBrains Mono', 'Fira Code', Menlo, Consolas, 'DejaVu Sans Mono', monospace">
+<title id="t">asifahamed-ece, shown as a fastfetch panel</title>
+<desc id="d">A terminal running fastfetch. On the left, a microcontroller drawn in text with the name ASIF on it. On the right: OS: Arch Linux; Host: B.E. ECE @ Rajalakshmi Engineering College; Kernel: Embedded C, bare-metal and FreeRTOS; Boards: STM32F411, ESP32, ESP32-S3; Radios: ESP-NOW, LoRa, BLE, Wi-Fi; Focus: Device drivers, low-power firmware; Languages: C, C++, Python, Bash; WM: Hyprland; Shell: Caelestia; Terminal: kitty; Locale: Tamil Nadu, India. Motto: Debugging is just aggressive learning.</desc>
+<style>
+.base{fill:#0b1015}.text{fill:#e6edf3}.sub{fill:#9198a1}.line{fill:#3d444d}.mauve{fill:#00FF9D}.blue{fill:#00E5FF}.green{fill:#00FF9D}.peach{fill:#FFB300}.red{fill:#FF5252}.yellow{fill:#FFC400}.teal{fill:#40C4FF}.pink{fill:#FF2ED1}.violet{fill:#B388FF}.orange{fill:#FF7043}.win{fill:#0b1015;stroke:#00FF9D;stroke-width:2}.b{font-weight:700}.ty{opacity:0}.glow{filter:url(#g)}
+@keyframes blink{0%,49%{opacity:1}50%,to{opacity:0}}
+@keyframes sig{0%,8%{opacity:1}16%,to{opacity:.35}}
+@media (prefers-reduced-motion:no-preference){.cur{animation:blink 1.1s step-end infinite}.pin{animation:sig 4s linear infinite}}
+.bar{fill:#161b22}.pw{fill:none;stroke:#9198a1;stroke-width:1.8;stroke-linecap:round}
+@keyframes t0{0%,5.70%{opacity:0}5.71%,41.70%{opacity:1}41.71%,to{opacity:0}}
+@keyframes t1{0%,6.49%{opacity:0}6.50%,41.35%{opacity:1}41.36%,to{opacity:0}}
+@keyframes t2{0%,7.28%{opacity:0}7.29%,40.99%{opacity:1}41.00%,to{opacity:0}}
+@keyframes t3{0%,8.06%{opacity:0}8.07%,40.63%{opacity:1}40.64%,to{opacity:0}}
+@keyframes t4{0%,8.85%{opacity:0}8.86%,40.28%{opacity:1}40.29%,to{opacity:0}}
+@keyframes t5{0%,9.63%{opacity:0}9.64%,39.92%{opacity:1}39.93%,to{opacity:0}}
+@keyframes t6{0%,10.42%{opacity:0}10.43%,39.56%{opacity:1}39.57%,to{opacity:0}}
+@keyframes t7{0%,11.20%{opacity:0}11.21%,39.20%{opacity:1}39.21%,to{opacity:0}}
+@keyframes t8{0%,11.99%{opacity:0}12.00%,38.85%{opacity:1}38.86%,to{opacity:0}}
+@keyframes t9{0%,12.78%{opacity:0}12.79%,38.49%{opacity:1}38.50%,to{opacity:0}}
+@keyframes t10{0%,48.85%{opacity:0}48.86%,89.42%{opacity:1}89.43%,to{opacity:0}}
+@keyframes t11{0%,49.63%{opacity:0}49.64%,89.06%{opacity:1}89.07%,to{opacity:0}}
+@keyframes t12{0%,50.42%{opacity:0}50.43%,88.70%{opacity:1}88.71%,to{opacity:0}}
+@keyframes t13{0%,51.20%{opacity:0}51.21%,88.35%{opacity:1}88.36%,to{opacity:0}}
+@keyframes t14{0%,51.99%{opacity:0}52.00%,87.99%{opacity:1}88.00%,to{opacity:0}}
+@keyframes t15{0%,52.78%{opacity:0}52.79%,87.63%{opacity:1}87.64%,to{opacity:0}}
+@keyframes t16{0%,53.56%{opacity:0}53.57%,87.28%{opacity:1}87.29%,to{opacity:0}}
+@keyframes t17{0%,54.35%{opacity:0}54.36%,86.92%{opacity:1}86.93%,to{opacity:0}}
+@keyframes t18{0%,55.13%{opacity:0}55.14%,86.56%{opacity:1}86.57%,to{opacity:0}}
+@keyframes t19{0%,55.92%{opacity:0}55.93%,86.20%{opacity:1}86.21%,to{opacity:0}}
+@keyframes t20{0%,56.70%{opacity:0}56.71%,85.85%{opacity:1}85.86%,to{opacity:0}}
+@keyframes t21{0%,57.49%{opacity:0}57.50%,85.49%{opacity:1}85.50%,to{opacity:0}}
+@keyframes t22{0%,58.28%{opacity:0}58.29%,85.13%{opacity:1}85.14%,to{opacity:0}}
+@keyframes t23{0%,59.06%{opacity:0}59.07%,84.78%{opacity:1}84.79%,to{opacity:0}}
+@keyframes mv{0.00%{transform:translateX(0.00px)}5.71%{transform:translateX(8.85px)}6.50%{transform:translateX(17.70px)}7.29%{transform:translateX(26.55px)}8.07%{transform:translateX(35.40px)}8.86%{transform:translateX(44.25px)}9.64%{transform:translateX(53.10px)}10.43%{transform:translateX(61.95px)}11.21%{transform:translateX(70.80px)}12.00%{transform:translateX(79.65px)}12.79%{transform:translateX(88.50px)}38.50%{transform:translateX(79.65px)}38.86%{transform:translateX(70.80px)}39.21%{transform:translateX(61.95px)}39.57%{transform:translateX(53.10px)}39.93%{transform:translateX(44.25px)}40.29%{transform:translateX(35.40px)}40.64%{transform:translateX(26.55px)}41.00%{transform:translateX(17.70px)}41.36%{transform:translateX(8.85px)}41.71%{transform:translateX(0.00px)}48.86%{transform:translateX(8.85px)}49.64%{transform:translateX(17.70px)}50.43%{transform:translateX(26.55px)}51.21%{transform:translateX(35.40px)}52.00%{transform:translateX(44.25px)}52.79%{transform:translateX(53.10px)}53.57%{transform:translateX(61.95px)}54.36%{transform:translateX(70.80px)}55.14%{transform:translateX(79.65px)}55.93%{transform:translateX(88.50px)}56.71%{transform:translateX(97.35px)}57.50%{transform:translateX(106.20px)}58.29%{transform:translateX(115.05px)}59.07%{transform:translateX(123.90px)}84.79%{transform:translateX(115.05px)}85.14%{transform:translateX(106.20px)}85.50%{transform:translateX(97.35px)}85.86%{transform:translateX(88.50px)}86.21%{transform:translateX(79.65px)}86.57%{transform:translateX(70.80px)}86.93%{transform:translateX(61.95px)}87.29%{transform:translateX(53.10px)}87.64%{transform:translateX(44.25px)}88.00%{transform:translateX(35.40px)}88.36%{transform:translateX(26.55px)}88.71%{transform:translateX(17.70px)}89.07%{transform:translateX(8.85px)}89.43%{transform:translateX(0.00px)}to{transform:translateX(0)}}
+@media (prefers-reduced-motion:no-preference){.t0{animation:t0 14s linear infinite}.t1{animation:t1 14s linear infinite}.t2{animation:t2 14s linear infinite}.t3{animation:t3 14s linear infinite}.t4{animation:t4 14s linear infinite}.t5{animation:t5 14s linear infinite}.t6{animation:t6 14s linear infinite}.t7{animation:t7 14s linear infinite}.t8{animation:t8 14s linear infinite}.t9{animation:t9 14s linear infinite}.t10{animation:t10 14s linear infinite}.t11{animation:t11 14s linear infinite}.t12{animation:t12 14s linear infinite}.t13{animation:t13 14s linear infinite}.t14{animation:t14 14s linear infinite}.t15{animation:t15 14s linear infinite}.t16{animation:t16 14s linear infinite}.t17{animation:t17 14s linear infinite}.t18{animation:t18 14s linear infinite}.t19{animation:t19 14s linear infinite}.t20{animation:t20 14s linear infinite}.t21{animation:t21 14s linear infinite}.t22{animation:t22 14s linear infinite}.t23{animation:t23 14s linear infinite}.mvg{animation:mv 14s step-end infinite}.mv{animation:blink 1.1s step-end infinite}}
+</style>
+<defs><filter id="g" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+<rect x="1" y="1" width="842" height="446" rx="12" class="win"/>
+<rect x="12" y="12" width="30" height="424" rx="15" class="bar"/>
+<circle cx="27" cy="84" r="4" class="line"/>
+<circle cx="27" cy="104" r="4" class="line"/>
+<circle cx="27" cy="124" r="4" class="line"/>
+<rect x="21" y="26" width="12" height="42" rx="6" class="mauve"/>
+<path d="M23.2 410.2A6 6 0 1 0 30.8 410.2M27 406V413" class="pw"/>
+<g transform="translate(44 0)">
+<text x="28" y="38" font-size="14.5" class="mauve b" xml:space="preserve">$</text>
+<text x="46" y="38" font-size="14.5" class="text" xml:space="preserve">fastfetch</text>
+<text x="77.2" y="82" font-size="13.6" class="pin peach b" textLength="8.2" style="animation-delay:0.00s" xml:space="preserve">|</text>
+<text x="101.8" y="82" font-size="13.6" class="pin peach b" textLength="8.2" style="animation-delay:0.18s" xml:space="preserve">|</text>
+<text x="126.4" y="82" font-size="13.6" class="pin peach b" textLength="8.2" style="animation-delay:0.36s" xml:space="preserve">|</text>
+<text x="151" y="82" font-size="13.6" class="pin peach b" textLength="8.2" style="animation-delay:0.55s" xml:space="preserve">|</text>
+<text x="175.6" y="82" font-size="13.6" class="pin peach b" textLength="8.2" style="animation-delay:0.73s" xml:space="preserve">|</text>
+<text x="200.2" y="82" font-size="13.6" class="pin peach b" textLength="8.2" style="animation-delay:0.91s" xml:space="preserve">|</text>
+<text x="224.8" y="82" font-size="13.6" class="pin peach b" textLength="8.2" style="animation-delay:1.09s" xml:space="preserve">|</text>
+<text x="274" y="148.4" font-size="13.6" class="pin peach b" textLength="16.4" style="animation-delay:1.27s" xml:space="preserve">--</text>
+<text x="274" y="181.6" font-size="13.6" class="pin peach b" textLength="16.4" style="animation-delay:1.45s" xml:space="preserve">--</text>
+<text x="274" y="214.8" font-size="13.6" class="pin peach b" textLength="16.4" style="animation-delay:1.64s" xml:space="preserve">--</text>
+<text x="274" y="248" font-size="13.6" class="pin peach b" textLength="16.4" style="animation-delay:1.82s" xml:space="preserve">--</text>
+<text x="224.8" y="314.4" font-size="13.6" class="pin peach b" textLength="8.2" style="animation-delay:2.00s" xml:space="preserve">|</text>
+<text x="200.2" y="314.4" font-size="13.6" class="pin peach b" textLength="8.2" style="animation-delay:2.18s" xml:space="preserve">|</text>
+<text x="175.6" y="314.4" font-size="13.6" class="pin peach b" textLength="8.2" style="animation-delay:2.36s" xml:space="preserve">|</text>
+<text x="151" y="314.4" font-size="13.6" class="pin peach b" textLength="8.2" style="animation-delay:2.55s" xml:space="preserve">|</text>
+<text x="126.4" y="314.4" font-size="13.6" class="pin peach b" textLength="8.2" style="animation-delay:2.73s" xml:space="preserve">|</text>
+<text x="101.8" y="314.4" font-size="13.6" class="pin peach b" textLength="8.2" style="animation-delay:2.91s" xml:space="preserve">|</text>
+<text x="77.2" y="314.4" font-size="13.6" class="pin peach b" textLength="8.2" style="animation-delay:3.09s" xml:space="preserve">|</text>
+<text x="28" y="248" font-size="13.6" class="pin peach b" textLength="16.4" style="animation-delay:3.27s" xml:space="preserve">--</text>
+<text x="28" y="214.8" font-size="13.6" class="pin peach b" textLength="16.4" style="animation-delay:3.45s" xml:space="preserve">--</text>
+<text x="28" y="181.6" font-size="13.6" class="pin peach b" textLength="16.4" style="animation-delay:3.64s" xml:space="preserve">--</text>
+<text x="28" y="148.4" font-size="13.6" class="pin peach b" textLength="16.4" style="animation-delay:3.82s" xml:space="preserve">--</text>
+<text x="52.6" y="98.6" font-size="13.6" class="blue" textLength="221.4" xml:space="preserve">+-------------------------+</text>
+<text x="52.6" y="297.8" font-size="13.6" class="blue" textLength="221.4" xml:space="preserve">+-------------------------+</text>
+<text x="52.6" y="115.2" font-size="13.6" class="blue" textLength="8.2" xml:space="preserve">|</text>
+<text x="265.8" y="115.2" font-size="13.6" class="blue" textLength="8.2" xml:space="preserve">|</text>
+<text x="52.6" y="131.8" font-size="13.6" class="blue" textLength="8.2" xml:space="preserve">|</text>
+<text x="265.8" y="131.8" font-size="13.6" class="blue" textLength="8.2" xml:space="preserve">|</text>
+<text x="52.6" y="148.4" font-size="13.6" class="blue" textLength="8.2" xml:space="preserve">|</text>
+<text x="265.8" y="148.4" font-size="13.6" class="blue" textLength="8.2" xml:space="preserve">|</text>
+<text x="52.6" y="165" font-size="13.6" class="blue" textLength="8.2" xml:space="preserve">|</text>
+<text x="265.8" y="165" font-size="13.6" class="blue" textLength="8.2" xml:space="preserve">|</text>
+<text x="52.6" y="181.6" font-size="13.6" class="blue" textLength="8.2" xml:space="preserve">|</text>
+<text x="265.8" y="181.6" font-size="13.6" class="blue" textLength="8.2" xml:space="preserve">|</text>
+<text x="52.6" y="198.2" font-size="13.6" class="blue" textLength="8.2" xml:space="preserve">|</text>
+<text x="265.8" y="198.2" font-size="13.6" class="blue" textLength="8.2" xml:space="preserve">|</text>
+<text x="52.6" y="214.8" font-size="13.6" class="blue" textLength="8.2" xml:space="preserve">|</text>
+<text x="265.8" y="214.8" font-size="13.6" class="blue" textLength="8.2" xml:space="preserve">|</text>
+<text x="52.6" y="231.4" font-size="13.6" class="blue" textLength="8.2" xml:space="preserve">|</text>
+<text x="265.8" y="231.4" font-size="13.6" class="blue" textLength="8.2" xml:space="preserve">|</text>
+<text x="52.6" y="248" font-size="13.6" class="blue" textLength="8.2" xml:space="preserve">|</text>
+<text x="265.8" y="248" font-size="13.6" class="blue" textLength="8.2" xml:space="preserve">|</text>
+<text x="52.6" y="264.6" font-size="13.6" class="blue" textLength="8.2" xml:space="preserve">|</text>
+<text x="265.8" y="264.6" font-size="13.6" class="blue" textLength="8.2" xml:space="preserve">|</text>
+<text x="52.6" y="281.2" font-size="13.6" class="blue" textLength="8.2" xml:space="preserve">|</text>
+<text x="265.8" y="281.2" font-size="13.6" class="blue" textLength="8.2" xml:space="preserve">|</text>
+<text x="69" y="115.2" font-size="13.6" class="blue" textLength="8.2" xml:space="preserve">o</text>
+<g class="glow">
+<text x="85.4" y="165" font-size="13.6" class="mauve b" textLength="16.4" xml:space="preserve">##</text>
+<text x="126.4" y="165" font-size="13.6" class="mauve b" textLength="32.8" xml:space="preserve">####</text>
+<text x="175.6" y="165" font-size="13.6" class="mauve b" textLength="24.6" xml:space="preserve">###</text>
+<text x="216.6" y="165" font-size="13.6" class="mauve b" textLength="32.8" xml:space="preserve">####</text>
+<text x="77.2" y="181.6" font-size="13.6" class="mauve b" textLength="8.2" xml:space="preserve">#</text>
+<text x="101.8" y="181.6" font-size="13.6" class="mauve b" textLength="8.2" xml:space="preserve">#</text>
+<text x="126.4" y="181.6" font-size="13.6" class="mauve b" textLength="8.2" xml:space="preserve">#</text>
+<text x="183.8" y="181.6" font-size="13.6" class="mauve b" textLength="8.2" xml:space="preserve">#</text>
+<text x="216.6" y="181.6" font-size="13.6" class="mauve b" textLength="8.2" xml:space="preserve">#</text>
+<text x="77.2" y="198.2" font-size="13.6" class="mauve b" textLength="32.8" xml:space="preserve">####</text>
+<text x="126.4" y="198.2" font-size="13.6" class="mauve b" textLength="32.8" xml:space="preserve">####</text>
+<text x="183.8" y="198.2" font-size="13.6" class="mauve b" textLength="8.2" xml:space="preserve">#</text>
+<text x="216.6" y="198.2" font-size="13.6" class="mauve b" textLength="24.6" xml:space="preserve">###</text>
+<text x="77.2" y="214.8" font-size="13.6" class="mauve b" textLength="8.2" xml:space="preserve">#</text>
+<text x="101.8" y="214.8" font-size="13.6" class="mauve b" textLength="8.2" xml:space="preserve">#</text>
+<text x="151" y="214.8" font-size="13.6" class="mauve b" textLength="8.2" xml:space="preserve">#</text>
+<text x="183.8" y="214.8" font-size="13.6" class="mauve b" textLength="8.2" xml:space="preserve">#</text>
+<text x="216.6" y="214.8" font-size="13.6" class="mauve b" textLength="8.2" xml:space="preserve">#</text>
+<text x="77.2" y="231.4" font-size="13.6" class="mauve b" textLength="8.2" xml:space="preserve">#</text>
+<text x="101.8" y="231.4" font-size="13.6" class="mauve b" textLength="8.2" xml:space="preserve">#</text>
+<text x="126.4" y="231.4" font-size="13.6" class="mauve b" textLength="32.8" xml:space="preserve">####</text>
+<text x="175.6" y="231.4" font-size="13.6" class="mauve b" textLength="24.6" xml:space="preserve">###</text>
+<text x="216.6" y="231.4" font-size="13.6" class="mauve b" textLength="8.2" xml:space="preserve">#</text>
+</g>
+<text x="77.2" y="264.6" font-size="13.6" class="sub" textLength="131.2" xml:space="preserve">embedded systems</text>
+<g class="glow">
+<text x="314" y="82" font-size="14.5" class="mauve b" xml:space="preserve">asif</text>
+<text x="349.4" y="82" font-size="14.5" class="text" xml:space="preserve">@</text>
+<text x="358.25" y="82" font-size="14.5" class="mauve b" xml:space="preserve">shadowarch</text>
+</g>
+<text x="314" y="98" font-size="14.5" class="line" textLength="132.75" xml:space="preserve">---------------</text>
+<text x="314" y="118" font-size="14.5" class="mauve b" xml:space="preserve">OS</text>
+<text x="408" y="118" font-size="14" class="text" xml:space="preserve">Arch Linux</text>
+<text x="314" y="141" font-size="14.5" class="mauve b" xml:space="preserve">Host</text>
+<text x="408" y="141" font-size="14" class="text" xml:space="preserve">B.E. ECE @ Rajalakshmi Engineering College</text>
+<text x="314" y="164" font-size="14.5" class="mauve b" xml:space="preserve">Kernel</text>
+<text x="408" y="164" font-size="14" class="text" xml:space="preserve">Embedded C, bare-metal and FreeRTOS</text>
+<text x="314" y="187" font-size="14.5" class="mauve b" xml:space="preserve">Boards</text>
+<text x="408" y="187" font-size="14" class="text" xml:space="preserve">STM32F411, ESP32, ESP32-S3</text>
+<text x="314" y="210" font-size="14.5" class="mauve b" xml:space="preserve">Radios</text>
+<text x="408" y="210" font-size="14" class="text" xml:space="preserve">ESP-NOW, LoRa, BLE, Wi-Fi</text>
+<text x="314" y="233" font-size="14.5" class="mauve b" xml:space="preserve">Focus</text>
+<text x="408" y="233" font-size="14" class="text" xml:space="preserve">Device drivers, low-power firmware</text>
+<text x="314" y="256" font-size="14.5" class="mauve b" xml:space="preserve">Languages</text>
+<text x="408" y="256" font-size="14" class="text" xml:space="preserve">C, C++, Python, Bash</text>
+<text x="314" y="279" font-size="14.5" class="mauve b" xml:space="preserve">WM</text>
+<text x="408" y="279" font-size="14" class="text" xml:space="preserve">Hyprland</text>
+<text x="314" y="302" font-size="14.5" class="mauve b" xml:space="preserve">Shell</text>
+<text x="408" y="302" font-size="14" class="text" xml:space="preserve">Caelestia</text>
+<text x="314" y="325" font-size="14.5" class="mauve b" xml:space="preserve">Terminal</text>
+<text x="408" y="325" font-size="14" class="text" xml:space="preserve">kitty</text>
+<text x="314" y="348" font-size="14.5" class="mauve b" xml:space="preserve">Locale</text>
+<text x="408" y="348" font-size="14" class="text" xml:space="preserve">Tamil Nadu, India</text>
+<circle cx="322" cy="372" r="8" class="red"/>
+<circle cx="348" cy="372" r="8" class="orange"/>
+<circle cx="374" cy="372" r="8" class="yellow"/>
+<circle cx="400" cy="372" r="8" class="green"/>
+<circle cx="426" cy="372" r="8" class="blue"/>
+<circle cx="452" cy="372" r="8" class="teal"/>
+<circle cx="478" cy="372" r="8" class="violet"/>
+<circle cx="504" cy="372" r="8" class="pink"/>
+<text x="28" y="377" font-size="13" class="sub" xml:space="preserve">"Debugging is just</text>
+<text x="28" y="395" font-size="13" class="sub" xml:space="preserve"> aggressive learning."</text>
+<text x="28" y="430" font-size="14.5" class="mauve b" xml:space="preserve">$</text>
+<text x="46" y="430" font-size="14.5" class="text" xml:space="preserve"></text>
+<g class="mvg"><rect x="46" y="417" width="9" height="17" rx="2" class="mauve mv"/></g>
+<text x="46" y="430" font-size="14.5" class="ty t0 text" xml:space="preserve">m</text>
+<text x="54.85" y="430" font-size="14.5" class="ty t1 text" xml:space="preserve">a</text>
+<text x="63.7" y="430" font-size="14.5" class="ty t2 text" xml:space="preserve">k</text>
+<text x="72.55" y="430" font-size="14.5" class="ty t3 text" xml:space="preserve">e</text>
+<text x="81.4" y="430" font-size="14.5" class="ty t4 text" xml:space="preserve"> </text>
+<text x="90.25" y="430" font-size="14.5" class="ty t5 text" xml:space="preserve">f</text>
+<text x="99.1" y="430" font-size="14.5" class="ty t6 text" xml:space="preserve">l</text>
+<text x="107.95" y="430" font-size="14.5" class="ty t7 text" xml:space="preserve">a</text>
+<text x="116.8" y="430" font-size="14.5" class="ty t8 text" xml:space="preserve">s</text>
+<text x="125.65" y="430" font-size="14.5" class="ty t9 text" xml:space="preserve">h</text>
+<text x="46" y="430" font-size="14.5" class="ty t10 text" xml:space="preserve">i</text>
+<text x="54.85" y="430" font-size="14.5" class="ty t11 text" xml:space="preserve">d</text>
+<text x="63.7" y="430" font-size="14.5" class="ty t12 text" xml:space="preserve">f</text>
+<text x="72.55" y="430" font-size="14.5" class="ty t13 text" xml:space="preserve">.</text>
+<text x="81.4" y="430" font-size="14.5" class="ty t14 text" xml:space="preserve">p</text>
+<text x="90.25" y="430" font-size="14.5" class="ty t15 text" xml:space="preserve">y</text>
+<text x="99.1" y="430" font-size="14.5" class="ty t16 text" xml:space="preserve"> </text>
+<text x="107.95" y="430" font-size="14.5" class="ty t17 text" xml:space="preserve">m</text>
+<text x="116.8" y="430" font-size="14.5" class="ty t18 text" xml:space="preserve">o</text>
+<text x="125.65" y="430" font-size="14.5" class="ty t19 text" xml:space="preserve">n</text>
+<text x="134.5" y="430" font-size="14.5" class="ty t20 text" xml:space="preserve">i</text>
+<text x="143.35" y="430" font-size="14.5" class="ty t21 text" xml:space="preserve">t</text>
+<text x="152.2" y="430" font-size="14.5" class="ty t22 text" xml:space="preserve">o</text>
+<text x="161.05" y="430" font-size="14.5" class="ty t23 text" xml:space="preserve">r</text>
+</g>
+</svg>

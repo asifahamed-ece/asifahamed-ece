@@ -53,10 +53,7 @@
 </h2>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/asifahamed-ece/asifahamed-ece/main/output/about-glow.svg">
-    <img src="https://raw.githubusercontent.com/asifahamed-ece/asifahamed-ece/main/output/about-light.svg" alt="About Me" />
-  </picture>
+  <img src="assets/profile/fastfetch.svg" width="844" alt="asifahamed-ece, shown as a fastfetch panel: A terminal running fastfetch. On the left, a microcontroller drawn in text with the name ASIF on it. On the right: OS: Arch Linux; Host: B.E. ECE @ Rajalakshmi Engineering College; Kernel: Embedded C, bare-metal and FreeRTOS; Boards: STM32F411, ESP32, ESP32-S3; Radios: ESP-NOW, LoRa, BLE, Wi-Fi; Focus: Device drivers, low-power firmware; Languages: C, C++, Python, Bash; WM: Hyprland; Shell: Caelestia; Terminal: kitty; Locale: Tamil Nadu, India. Motto: Debugging is just aggressive learning." />
 </p>
 
 ---
@@ -83,16 +80,8 @@
   </picture>
 </h2>
 
-<!-- Constellation size: edit the width/height pair below, or run
-     python3 tools/constellation_size.py --set <width> which keeps the two in
-     sync and prints the valid widths (the native canvas is 800x722, so 800 is
-     the ceiling before the artwork upscales). GitHub strips style attributes
-     here, so the width attribute is the only knob, but it injects
-     max-width:100% itself, so a fixed width still shrinks to fit on mobile.
-     Declaring height alongside width lets GitHub reserve the space and stops
-     the page reflowing once the image loads. -->
-<p align="left">
-  <img src="assets/domain-constellation.svg" width="600" height="542" alt="A hexagonal star network map in which a green hexagonal Asif embedded-systems hub at the centre is joined by six short colour-coded signal traces to six green domain cards set at the six points of an even hexagon, with Bare-Metal C at the top, ESP32 and FreeRTOS down the right, Systems and Linux at the bottom, and Edge AI and Wireless up the left, while three packets of each colour stream continuously outward from the hub to its card and the card borders, status dots and hub outline breathe slowly in a staggered ripple." />
+<p align="center">
+  <img src="assets/profile/domains.svg" width="844" alt="What I work on: stm32: bare registers, HAL, I2C, USB audio; linux: processes, threads, modules; esp32: ESP-IDF, Arduino, Wi-Fi, SoftAP; wireless: ESP-NOW, LoRa, BLE; freertos: tasks, queues, scheduling; edge-ai: models that run on the chip" />
 </p>
 
 <h2 align="left">
@@ -137,214 +126,20 @@
   </picture>
 </h2>
 
-<table>
-<tr>
-<td width="50%" valign="top" style="padding: 12px;">
+<p align="center">
+  <a href="https://github.com/asifahamed-ece/RescuePulse"><img src="assets/profile/card-rescuepulse.svg" width="400" alt="RescuePulse: Hears an emergency siren, finds its side and turns that lane green. Built with ESP32-S3, TFLite Micro, FreeRTOS." /></a>
+  <a href="https://github.com/asifahamed-ece/UsbAudioDac"><img src="assets/profile/card-usbaudiodac.svg" width="400" alt="UsbAudioDac: A USB speaker that needs no drivers on Linux, Windows or macOS. Built with STM32F411, USB Audio, I2S/DMA." /></a>
+  <a href="https://github.com/asifahamed-ece/SilvaLink"><img src="assets/profile/card-silvalink.svg" width="400" alt="SilvaLink: LoRa and BLE mesh node for emergencies. 2nd place, hardware, Makeathon 7.0. Built with ESP32, LoRa, BLE, low power." /></a>
+  <a href="https://github.com/asifahamed-ece/Aplus_Connect"><img src="assets/profile/card-aplus-connect.svg" width="400" alt="A+ Connect: Clipboard, files, notifications and screen between Android and Linux. Built with Electron, Android, D-Bus, TLS 1.3." /></a>
+</p>
 
-<h4><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Satellite%20Antenna.png" width="20" height="20" style="vertical-align: middle;" /> <code>[wireless-quiz-buzzer]</code></h4>
-<p style="font-size: 14px; margin: 4px 0;">
-<strong>Stack:</strong> <code>ESP32</code> <code>ESP-NOW</code> <code>WebSockets</code> <code>C++</code>
-</p>
-<p style="font-size: 13px; margin: 4px 0;">
-A wireless, real-time quiz buzzer system with <strong>microsecond precision</strong> timing and a live web dashboard. Professional features for academic competitions.
-</p>
-<p style="font-size: 13px;"><a href="https://github.com/asifahamed-ece/wireless-quiz-buzzer">Repository →</a></p>
-
-</td>
-<td width="50%" valign="top" style="padding: 12px;">
-
-<h4><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Electric%20Plug.png" width="20" height="20" style="vertical-align: middle;" /> <code>[BareMetal_I2C_Driver]</code></h4>
-<p style="font-size: 14px; margin: 4px 0;">
-<strong>Stack:</strong> <code>STM32F411</code> <code>C</code> <code>Register-Level</code>
-</p>
-<p style="font-size: 13px; margin: 4px 0;">
-A from-scratch I2C driver for SSD1306 OLED displays on STM32F411 Black Pill. <strong>No HAL</strong>. Direct register configuration from the ARM Cortex-M4 reference manual.
-</p>
-<p style="font-size: 13px;"><a href="https://github.com/asifahamed-ece/BareMetal_I2C_Driver">Repository →</a></p>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top" style="padding: 12px;">
-
-<h4><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Magnifying%20Glass%20Tilted%20Left.png" width="20" height="20" style="vertical-align: middle;" /> <code>[ciopt]</code></h4>
-<p style="font-size: 14px; margin: 4px 0;">
-<strong>Stack:</strong> <code>C</code> <code>Tree-sitter</code> <code>Static Analysis</code>
-</p>
-<p style="font-size: 13px; margin: 4px 0;">
-CiOpt — AI-Powered C Code Complexity and Optimization Engine. Detects Big-O complexity, unsafe memory ops, and dead code.
-</p>
-<p style="font-size: 13px;"><a href="https://github.com/asifahamed-ece/ciopt">Repository →</a></p>
-
-</td>
-<td width="50%" valign="top" style="padding: 12px;">
-
-<h4><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Satellite%20Antenna.png" width="20" height="20" style="vertical-align: middle;" /> <code>[SilvaLink]</code></h4>
-<p style="font-size: 14px; margin: 4px 0;">
-<strong>Stack:</strong> <code>ESP32</code> <code>LoRa</code> <code>BLE</code> <code>Low-Power</code>
-</p>
-<p style="font-size: 13px; margin: 4px 0;">
-Bidirectional mesh emergency node with a duty-cycled low-power FSM. Sub-1800 INR per node. (Makeathon 7.0 - 2nd Place Hardware)
-</p>
-<p style="font-size: 13px;"><a href="https://github.com/asifahamed-ece/SilvaLink">Repository →</a></p>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top" style="padding: 12px;">
-
-<h4><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" width="20" height="20" style="vertical-align: middle;" /> <code>[FreeRTOS_Esp32]</code></h4>
-<p style="font-size: 14px; margin: 4px 0;">
-<strong>Stack:</strong> <code>FreeRTOS</code> <code>ESP-IDF</code> <code>ESP32</code> <code>C</code>
-</p>
-<p style="font-size: 13px; margin: 4px 0;">
-A structured learning journey and project portfolio documenting mastery of FreeRTOS on the ESP32. Bare-metal concepts, task scheduling, IPC, and real-world embedded applications.
-</p>
-<p style="font-size: 13px;"><a href="https://github.com/asifahamed-ece/FreeRTOS_Esp32">Repository →</a></p>
-
-</td>
-<td width="50%" valign="top" style="padding: 12px;">
-
-<h4><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Desktop%20Computer.png" width="20" height="20" style="vertical-align: middle;" /> <code>[I2C_Simulator]</code></h4>
-<p style="font-size: 14px; margin: 4px 0;">
-<strong>Stack:</strong> <code>JavaScript</code> <code>HTML/CSS</code> <code>Simulation</code>
-</p>
-<p style="font-size: 13px; margin: 4px 0;">
-An interactive simulation of the Inter Integrated Circuit Protocol (I2C) for conceptual clarity. Visualizes start/stop conditions, ACK/NACK, and data transfer.
-</p>
-<p style="font-size: 13px;"><a href="https://github.com/asifahamed-ece/I2C_Simulator">Repository →</a></p>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top" style="padding: 12px;">
-
-<h4><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Ambulance.png" width="20" height="20" style="vertical-align: middle;" /> <code>[RescuePulse]</code></h4>
-<p style="font-size: 14px; margin: 4px 0;">
-<strong>Stack:</strong> <code>C++</code> <code>Edge AI</code> <code>Machine Learning</code>
-</p>
-<p style="font-size: 13px; margin: 4px 0;">
-Edge AI based Emergency Vehicle Classification using machine learning. On-device inference for real-time detection.
-</p>
-<p style="font-size: 13px;"><a href="https://github.com/asifahamed-ece/RescuePulse">Repository →</a></p>
-
-</td>
-<td width="50%" valign="top" style="padding: 12px;">
-
-<h4><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Locked.png" width="20" height="20" style="vertical-align: middle;" /> <code>[QNX_RTOS_Encryption]</code></h4>
-<p style="font-size: 14px; margin: 4px 0;">
-<strong>Stack:</strong> <code>C</code> <code>QNX RTOS</code> <code>Cryptography</code>
-</p>
-<p style="font-size: 13px; margin: 4px 0;">
-A QNX RTOS encryption implementation focusing on secure communication primitives for real-time systems.
-</p>
-<p style="font-size: 13px;"><a href="https://github.com/asifahamed-ece/QNX_RTOS_Encryption">Repository →</a></p>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top" style="padding: 12px;">
-
-<h4><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Travel%20and%20places/Rocket.png" width="20" height="20" style="vertical-align: middle;" /> <code>[embedded-systems-journey]</code></h4>
-<p style="font-size: 14px; margin: 4px 0;">
-<strong>Stack:</strong> <code>C</code> <code>Embedded Systems</code> <code>IoT</code>
-</p>
-<p style="font-size: 13px; margin: 4px 0;">
-A curated portfolio of hands-on projects and learning logs in embedded systems and IoT. Demonstrates C programming, microcontroller development, and wireless communication.
-</p>
-<p style="font-size: 13px;"><a href="https://github.com/asifahamed-ece/embedded-systems-journey">Repository →</a></p>
-
-</td>
-<td width="50%" valign="top" style="padding: 12px;">
-
-<h4><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Animals/Penguin.png" width="20" height="20" style="vertical-align: middle;" /> <code>[Linux_Kernel_and_Driver_Development]</code></h4>
-<p style="font-size: 14px; margin: 4px 0;">
-<strong>Stack:</strong> <code>C</code> <code>Linux Kernel</code> <code>LKMs</code>
-</p>
-<p style="font-size: 13px; margin: 4px 0;">
-My journey into Linux Kernel Development, Loadable Kernel Modules (LKMs), and Character Drivers.
-</p>
-<p style="font-size: 13px;"><a href="https://github.com/asifahamed-ece/Linux_Kernel_and_Driver_Development">Repository →</a></p>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top" style="padding: 12px;">
-
-<h4><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Gear.png" width="20" height="20" style="vertical-align: middle;" /> <code>[system_programming]</code></h4>
-<p style="font-size: 14px; margin: 4px 0;">
-<strong>Stack:</strong> <code>C</code> <code>Linux</code> <code>Systems</code>
-</p>
-<p style="font-size: 13px; margin: 4px 0;">
-A comprehensive technical guide covering fundamental concepts of Linux System Programming: file operations, process management, thread synchronization, and IPC.
-</p>
-<p style="font-size: 13px;"><a href="https://github.com/asifahamed-ece/system_programming">Repository →</a></p>
-
-</td>
-<td width="50%" valign="top" style="padding: 12px;">
-
-<h4><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Desktop%20Computer.png" width="20" height="20" style="vertical-align: middle;" /> <code>[dotfiles]</code></h4>
-<p style="font-size: 14px; margin: 4px 0;">
-<strong>Stack:</strong> <code>Shell</code> <code>Arch Linux</code> <code>Bash</code>
-</p>
-<p style="font-size: 13px; margin: 4px 0;">
-My first Arch Linux Rice — curated configuration files and dotfiles for a terminal-centric development environment.
-</p>
-<p style="font-size: 13px;"><a href="https://github.com/asifahamed-ece/dotfiles">Repository →</a></p>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top" style="padding: 12px;">
-
-<h4><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Shield.png" width="20" height="20" style="vertical-align: middle;" /> <code>[sentinel]</code></h4>
-<p style="font-size: 14px; margin: 4px 0;">
-<strong>Stack:</strong> <code>C++</code> <code>ESP32</code> <code>ESP-NOW</code> <code>IoT</code>
-</p>
-<p style="font-size: 13px; margin: 4px 0;">
-Real-time wearable IoT safety monitor for industrial workers. Offline-ready ESP-NOW telemetry with 4-stage fall detection, environmental hazard monitoring, and a live WebSocket dashboard.
-</p>
-<p style="font-size: 13px;"><a href="https://github.com/asifahamed-ece/sentinel">Repository →</a></p>
-
-</td>
-<td width="50%" valign="top" style="padding: 12px;">
-
-<h4><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Brain.png" width="20" height="20" style="vertical-align: middle;" /> <code>[Deep-Learning--Neural-Networks]</code></h4>
-<p style="font-size: 14px; margin: 4px 0;">
-<strong>Stack:</strong> <code>Python</code> <code>Jupyter</code> <code>Neural Networks</code>
-</p>
-<p style="font-size: 13px; margin: 4px 0;">
-Work done during my Internship at CSIR, Chennai. Neural network experiments and implementations.
-</p>
-<p style="font-size: 13px;"><a href="https://github.com/asifahamed-ece/Deep-Learning--Neural-Networks">Repository →</a></p>
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top" style="padding: 12px;">
-
-<h4><img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Objects/Headphone.png" width="20" height="20" style="vertical-align: middle;" /> <code>[UsbAudioDac]</code></h4>
-<p style="font-size: 14px; margin: 4px 0;">
-<strong>Stack:</strong> <code>STM32F411</code> <code>USB Audio Class 1.0</code> <code>I2S/DMA</code> <code>FreeRTOS</code> <code>C</code>
-</p>
-<p style="font-size: 13px; margin: 4px 0;">
-A self-built USB speaker that enumerates as a standard <strong>USB Audio Class 1.0</strong> device, so it is plug-and-play on Linux, Windows and macOS with no drivers. I2S + DMA into a MAX98357A DAC and Class D amplifier, with a lock-free SPSC ring buffer between the USB and I2S stages.
-</p>
-<p style="font-size: 13px;"><a href="https://github.com/asifahamed-ece/UsbAudioDac">Repository →</a></p>
-</td>
-<td width="50%" valign="top" style="padding: 12px;">
-  
-<h4><img src="https://raw.githubusercontent.com/asifahamed-ece/Aplus_Connect/main/assets/icons/a-plus-connect.svg" width="24" height="24" alt="A+ Connect logo" style="vertical-align: middle;"><code>[A+ Connect]</code></h4>
-<p style="font-size: 14px; margin: 4px 0;">
-<strong>Stack:</strong> <code>Electron</code> <code>Android</code> <code>D-Bus</code> <code>TLS 1.3</code> <code>ADB</code> <code>scrcpy</code> <code>Agentic Coding</code>
-</p>
-<p style="font-size: 13px; margin: 4px 0;">
-An open-source Android companion for seamless OPPO-to-Linux clipboard, file, notification, and screen-mirroring connectivity.
-</p>
-<p style="font-size: 13px;"><a href="https://github.com/asifahamed-ece/Aplus_Connect">Repository →</a></p>
-</td>
-</tr>
-</table>
+<pre>
+firmware/  <a href="https://github.com/asifahamed-ece/BareMetal_I2C_Driver">BareMetal_I2C_Driver</a>  <a href="https://github.com/asifahamed-ece/FreeRTOS_Esp32">FreeRTOS_Esp32</a>  <a href="https://github.com/asifahamed-ece/QNX_RTOS_Encryption">QNX_RTOS_Encryption</a>
+wireless/  <a href="https://github.com/asifahamed-ece/sentinel">sentinel</a>  <a href="https://github.com/asifahamed-ece/wireless-quiz-buzzer">wireless-quiz-buzzer</a>
+linux/     <a href="https://github.com/asifahamed-ece/Linux_Kernel_and_Driver_Development">Linux_Kernel_and_Driver_Development</a>  <a href="https://github.com/asifahamed-ece/system_programming">system_programming</a>  <a href="https://github.com/asifahamed-ece/dotfiles">dotfiles</a>
+learning/  <a href="https://github.com/asifahamed-ece/embedded-systems-journey">embedded-systems-journey</a>  <a href="https://github.com/asifahamed-ece/Deep-Learning--Neural-Networks">Deep-Learning--Neural-Networks</a>
+tools/     <a href="https://github.com/asifahamed-ece/ciopt">ciopt</a>  <a href="https://github.com/asifahamed-ece/I2C_Simulator">I2C_Simulator</a>
+</pre>
 
 ---
 
